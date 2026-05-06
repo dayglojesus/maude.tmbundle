@@ -10,7 +10,7 @@ export TM_MAUDE="${TM_MAUDE:-maude}"
 
 TM_WORD="${TM_SELECTED_TEXT:-$TM_CURRENT_WORD}"
 
-ruby18 -- "$TM_BUNDLE_SUPPORT/run_maudemate.rb" "reduce $TM_WORD ."</string>
+"${TM_RUBY:-/usr/bin/ruby}" -- "$TM_BUNDLE_SUPPORT/run_maudemate.rb" "reduce $TM_WORD ."</string>
 	<key>fallbackInput</key>
 	<string>word</string>
 	<key>input</key>

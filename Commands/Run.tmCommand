@@ -8,7 +8,7 @@
 	<string>#!/bin/bash
 export TM_MAUDE="${TM_MAUDE:-maude}"
 
-ruby18 -- "$TM_BUNDLE_SUPPORT/run_maudemate.rb"
+"${TM_RUBY:-/usr/bin/ruby}" -- "$TM_BUNDLE_SUPPORT/run_maudemate.rb"
 </string>
 	<key>input</key>
 	<string>document</string>
